@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: backstage-templates
+  description: SAV's backstage templates
+spec:
+  type: resource
+  owner: SAV
+  lifecycle: production
